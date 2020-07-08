@@ -1,0 +1,16 @@
+### Game Engine:
+ - Entry-point
+ - Application layer
+ - Window layer
+   - Input
+   - Events
+ - Renderer
+ - Render API abstraction
+ - Debugging support
+ - Scripting language
+ - Memory systems
+ - Entity-component system (ECS)
+ - Physics
+ - File IO
+ - Virtual file system (VFS)
+ - Build system
