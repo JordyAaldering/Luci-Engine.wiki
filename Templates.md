@@ -18,6 +18,7 @@ namespace Luci {
 
 	private:
 		// Private variables
+		// m_VariableName
 	};
 
 }
@@ -35,6 +36,7 @@ namespace Luci {
 namespace Luci {
 
 	// Static variables
+	// s_VariableName
 
 	// Functions
 
